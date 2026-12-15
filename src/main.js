@@ -2,7 +2,7 @@ import * as THREE from 'three';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Lenis from 'lenis';
-import { createStudioScene } from './scenes/studio.js';
+import { createStudioScene, applyResponsiveCamera } from './scenes/studio.js';
 import { createPressScene } from './scenes/press.js';
 import { createPaperSheetScene } from './scenes/paperSheet.js';
 import { createPaperRollScene } from './scenes/paperRoll.js';
@@ -153,13 +153,7 @@ gsap.ticker.lagSmoothing(0);
 function onResize() {
   const w = window.innerWidth;
   const h = window.innerHeight;
-  camera.aspect = w / h;
-  if (w >= 768) {
-    camera.setViewOffset(w, h, -w * 0.17, 0, w, h);
-  } else {
-    camera.clearViewOffset();
-  }
-  camera.updateProjectionMatrix();
+  applyResponsiveCamera(camera, w, h);
   renderer.setPixelRatio(Math.min(window.devicePixelRatio, 1.5));
   renderer.setSize(w, h);
   ScrollTrigger.refresh();

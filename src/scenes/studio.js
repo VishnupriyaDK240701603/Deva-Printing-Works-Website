@@ -9,6 +9,23 @@ export const PALETTE = {
 };
 
 /**
+ * Applies responsive FOV and screen-stage offset so 3D subjects sit in the
+ * right stage on desktop/tablet and in the upper stage on portrait mobile.
+ */
+export function applyResponsiveCamera(camera, w, h) {
+  const aspect = w / h;
+  camera.aspect = aspect;
+  camera.fov = aspect < 0.75 ? 50 : aspect < 1 ? 44 : 38;
+
+  if (w >= 721) {
+    camera.setViewOffset(w, h, -w * 0.17, 0, w, h);
+  } else {
+    camera.setViewOffset(w, h, 0, h * 0.1, w, h);
+  }
+  camera.updateProjectionMatrix();
+}
+
+/**
  * Creates the persistent Royal Midnight studio environment:
  * background, fog, warm golden key + royal rim lighting, floor, and subtle gold dust.
  */
@@ -23,11 +40,7 @@ export function createStudioScene({ isMobile, reducedMotion }) {
     0.1,
     100
   );
-  if (!isMobile) {
-    const w = window.innerWidth;
-    const h = window.innerHeight;
-    camera.setViewOffset(w, h, -w * 0.17, 0, w, h);
-  }
+  applyResponsiveCamera(camera, window.innerWidth, window.innerHeight);
   camera.position.set(1.35, 1.85, 3.35);
   camera.lookAt(0, 1.45, -1.25);
 
