@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://deva-printing-works-website.vercel.app/sitemap.xml
