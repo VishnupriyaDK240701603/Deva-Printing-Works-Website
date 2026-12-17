@@ -1,0 +1,15 @@
+# Deva Printing Works - AI Discovery
+Name: Deva Printing Works
+Description: Trusted custom and commercial printing press in Gummidipoondi, Tamil Nadu with 25+ years of experience.
+Location: No.15, Kattukollai 1st Street, Gummidipoondi 601201, Tamil Nadu, India
+Phone: +91 9444061189
+Email: devapress1972@gmail.com
+Hours: Monday - Saturday, 09:30 - 19:30
+Website: https://deva-printing-works-website.vercel.app/
+LLMs: https://deva-printing-works-website.vercel.app/llms.txt
+LLMs-Full: https://deva-printing-works-website.vercel.app/llms-full.txt
+Summary: https://deva-printing-works-website.vercel.app/ai/summary.json
+FAQ: https://deva-printing-works-website.vercel.app/ai/faq.json
+Service: https://deva-printing-works-website.vercel.app/ai/service.json
+Markdown: https://deva-printing-works-website.vercel.app/index.md
+Sitemap: https://deva-printing-works-website.vercel.app/sitemap.xml

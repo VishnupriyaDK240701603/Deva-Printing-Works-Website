@@ -1,0 +1,20 @@
+{
+  "name": "Deva Printing Works",
+  "description": "Trusted custom and commercial printing press in Gummidipoondi, Tamil Nadu with 25+ years of experience offering visiting cards, wedding invitations, brochures, pamphlets, letterpads, billbooks, and flex banners.",
+  "url": "https://deva-printing-works-website.vercel.app/",
+  "location": {
+    "streetAddress": "No.15, Kattukollai 1st Street",
+    "city": "Gummidipoondi",
+    "state": "Tamil Nadu",
+    "postalCode": "601201",
+    "country": "IN"
+  },
+  "contact": {
+    "telephone": "+91-9444061189",
+    "whatsapp": "https://wa.me/919444061189",
+    "email": "devapress1972@gmail.com"
+  },
+  "hours": "Monday - Saturday, 09:30 AM - 7:30 PM",
+  "experienceYears": "25+",
+  "lastUpdated": "2026-12-17"
+}
