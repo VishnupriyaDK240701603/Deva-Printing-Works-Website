@@ -2,20 +2,13 @@
 
 > Affordable custom and commercial printing press in Gummidipoondi, Tamil Nadu, India.
 
-## Business Details
-- **Name:** Deva Printing Works
-- **Address:** No.15, Kattukollai 1st Street, Gummidipoondi 601201, Tamil Nadu, India
-- **Phone / WhatsApp:** +91 9444061189 (https://wa.me/919444061189)
-- **Email:** devapress1972@gmail.com
-- **Hours:** Monday – Saturday, 9:30 AM – 7:30 PM
-- **Website:** https://deva-printing-works-website.vercel.app/
+Deva Printing Works is located at No.15, Kattukollai 1st Street, Gummidipoondi 601201, Tamil Nadu, India (open Monday – Saturday, 9:30 AM – 7:30 PM). Phone / WhatsApp: +91 9444061189. Email: devapress1972@gmail.com.
 
-## Services Offered
-- Visiting Cards (standard, matte, textured, gold-foil finishes)
-- Wedding & Event Invitations
-- Brochures & Pamphlets
-- Letterpads & Billbooks
-- Flex Banners & Posters
+Services offered: Visiting Cards (standard, matte, textured, gold-foil finishes), Wedding & Event Invitations, Brochures & Pamphlets, Letterpads & Billbooks, and Flex Banners & Posters.
 
-## How to Request a Quote
-Visitors can submit print specifications (quantity, paper stock/GSM, finish, and timeline) through the Quote Slip on the website or message directly on WhatsApp at +91 9444061189 for an affordable estimate.
+## Key Pages & Contact
+
+- [Deva Printing Works Home](https://deva-printing-works-website.vercel.app/): Overview of our custom printing press in Gummidipoondi, client reviews, services, and FAQs.
+- [Request a Print Quote](https://deva-printing-works-website.vercel.app/#act-07): Submit quantity, paper stock (GSM), finish, and delivery timeline via our Quote Slip.
+- [Chat on WhatsApp](https://wa.me/919444061189): Direct WhatsApp estimate and order support (+91 9444061189).
+- [XML Sitemap](https://deva-printing-works-website.vercel.app/sitemap.xml): Canonical URL index for search engines.
